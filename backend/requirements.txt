@@ -15,4 +15,4 @@ matplotlib==3.9.0
 # OCR
 Pillow==10.3.0
 pytesseract==0.3.10
-# (Optional) easyocr==1.7.1  -- uncomment if tesseract not available
+
